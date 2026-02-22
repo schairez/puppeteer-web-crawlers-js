@@ -4,7 +4,7 @@
   "description": "scrapper to fetch popular google times as histogram values  for google places and save as JSON ",
   "main": "index.js",
   "dependencies": {
-    "puppeteer": "^2.0.0"
+    "puppeteer": "^24.37.5"
   },
   "devDependencies": {},
   "scripts": {
